@@ -9,6 +9,8 @@ Each step of the project is documented in a separate Statistical Analysis Plan (
 
 ### 1. Algorithms for identifying neurodevelopmental outcomes in children
 
+The purpose of this demonstration project is to identify algorithms to identify the most children with each of the neurodevelopmental (ND) outcomes of interest (Attention Deficit Hyperactivity disorder, ADHD; Autistic spectrum disorder, ASD; Learning disability/intellectual development disorders, ID; and delayed infant development) in each of the following data sources: Finland (THL), France (EFEMERIS, POMME database, RHE 31 linked to EFEMERIS), Emilia Romagna, Tuscany (ARS), Norway (UOSL) and Wales (SAIL).
+
 The SAP of this part is available [at this link](https://docs.google.com/document/d/1Kqb0DJQITS_sTrJlgupxkkQrcyk1PwAo/edit?usp=drive_web&ouid=113274855056352606638&rtpof=true) .
 
 The most recent release of the script operationalising this step is available [here]().  
