@@ -1,1 +1,1 @@
-   pippo
+The DP2 wiki is [at this link](https://github.com/IMI-ConcePTION/DP2_SSRI-SNRI/wiki/ConcePTION-Demonstration-Project-2-Wiki).
