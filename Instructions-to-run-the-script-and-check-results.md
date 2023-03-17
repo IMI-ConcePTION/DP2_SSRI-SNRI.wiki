@@ -36,4 +36,94 @@ It contains the number of excluded people per each of the exclusion criteria bel
 
 
 > The last row of the flowchart (N) contains the number of children included in the study population 
+<br/>
+<br/>
+
+***
+2. _D5_diagnostic_setting__**outcome**                      
+ > with **outcome** that takeS values :"ADHD","ASD","ID"
+<br/>
+
+This 3 files contain the columns :
+
+* *  Number_diagnostic_codes_detected : "0", "1", "2", "3+"
+* *   sex_at_instance_creation : "M", "F", "Total"
+* *   Number_of_diagnosis : "First", "Second", "Third"
+* *   type_of_diagnostic_code : "specialist", "specialist"
+* *   N : count per strata
+* *  datasource:  name of the datasource as registered in the CDM_SOURCE
+
+
+<br/>
+<br/>
+
+***
+3. _D5_number_of_diagnosis__**outcome**                      
+ > with **outcome** that takeS values :"ADHD","ASD","ID"
+<br/>
+
+This 3 files contain the columns :
+
+* *  Number_diagnostic_codes_detected : "0", "1", "2", "3+"
+* *   sex_at_instance_creation : "M", "F", "Total"
+* *   Median_Time_in_study 
+* *   IQR_Median_Time_in_study
+* *   Mean_Time_in_study 
+* *   SD_Mean_Time_in_study 
+* *   Median_age_at_first_diagnosis 
+* *   IQR_Median_age_at_first_diagnosis 
+* *   Mean_age_at_first_diagnosis 
+* *   SD_Mean_age_at_first_diagnosis 
+* *   Median_time_btw_codes 
+* *   IQR_time_btw_codes 
+* *   Mean_time_btw_codes 
+* *   SD_time_btw_codes 
+* *   N : count per strata
+* *  datasource:  name of the datasource as registered in the CDM_SOURCE
+
+
+
+<br/>
+<br/>
+
+***
+4. _D5_number_of_medication_bydiagnosis__**outcome**                      
+ > with **outcome** that takeS values :"ADHD","ASD","ID"
+
+
+##### This table is produced only if the DAP has data on medicines in the extraction.
+
+<br/>
+
+This 3 files contain the columns :
+
+* *  Number_diagnostic_codes_detected : "0", "1", "2", "3+"
+* *   sex_at_instance_creation : "M", "F", "Total"
+* *   Median_Time_btw_diagnosis_medication 
+* *   IQR_Time_btw_diagnosis_medication 
+* *   Mean_Time_btw_diagnosis_medication 
+* *   SD_Time_btw_diagnosis_medication 
+* *   N : count per strata
+* *  datasource:  name of the datasource as registered in the CDM_SOURCE
+
+
+
+
+<br/>
+<br/>
+
+***
+5. _D5_algorithms_combinations__**outcome**                      
+ > with **outcome** that takeS values :"ADHD","ASD","ID"
+
+<br/>
+
+This 3 files contain the columns :
+
+* *   ALGO_1: 0 , 1
+* *   ALGO_2: 0 , 1
+* *   ALGO_4 : 0 , 1
+* *   N : count per strata
+* *  datasource:  name of the datasource as registered in the CDM_SOURCE
+
 
