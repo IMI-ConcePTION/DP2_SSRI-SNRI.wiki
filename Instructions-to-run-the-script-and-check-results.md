@@ -140,10 +140,10 @@ This 3 files contain the columns :
 This 3 files contain the columns :
 
 * *  timeframe : period of time of the availability od data for the specific datasource (example "2003-01-01-2019-12-31")
+* *  algorithm : string specifying the algorithm 
 * *  Birth_cohort : "1996-1999" (no DAP has data for 1995, so we will start with 1996), "2000-2004" , "2005-2009" , "2010-2014" , "2015-2019"
-* *  prev_ID_1 : Number of children for outcome ADHD matching algo 1,2,3 or 4 
-* *  in_population : Children in Source Cohort by ageband
-* *  N : count per strata
+* *  numerator : Number of children for outcome ADHD matching algo 1,2,3 or 4 
+* *  denominator : Children in Source Cohort by ageband
 * *  datasource:  name of the datasource as registered in the CDM_SOURCE
 
 
@@ -152,15 +152,14 @@ This 3 files contain the columns :
 
 ***
 7. _D4_prevalence__**outcome**_byage                     
- > with **outcome** that takeS values :"ADHD","ASD","ID"
+ > with **outcome** that takes values :"ADHD","ASD","ID"
 
 <br/>
 
 This 3 files contain the columns :
 
-* *  timeframe : period of time of the availability od data for the specific datasource (example "2003-01-01-2019-12-31")
+* *  algorithm : string specifying the algorithm 
+* *  numerator: Child years of follow-up (n) for outcome ADHD matching algo 1,2,3 or 4 
+* *  denominator: Child years identified with the specific outcome by ageband
 * *  Ageband: "0-4", "0-6", "0-12", "0-17"
-* *  prev_ID_1 : Number of children for outcome ADHD matching algo 1,2,3 or 4 
-* *  in_population : Children in Source Cohort by ageband
-* *  N : count per strata
 * *  datasource:  name of the datasource as registered in the CDM_SOURCE
