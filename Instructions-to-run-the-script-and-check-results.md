@@ -28,17 +28,18 @@ It contains the number of excluded people per each of the exclusion criteria bel
 * A_sex_or_birth_date_is_not_defined : have no birth date and sex information 
 * B_birth_date_absurd : have no valid date of birth
 * C_not_children : to be aged 18 or over at the study start 
-* not_linked_to_D3_mother_child_ids: child is not present in the dataset D3_mother_child_ids (the dataset produced by the pregnancy algorithm, containing all children born from a pregnancy from the pregnancy algorithm)
-* child_in_multiple_pregnancies: to be born from a pregnancy not in the pregnancy algorithm output 
-* child_not_LB
-* less_than6months_atstudyend
-* criterium_name
-* mother_notobservable_duringwholepregnancy
-* F_no_spells : not have at least one observability period
-* G_all_spells_start_after_ending : not have at least one observability period in which the start is before the end
-* H_no_spell_overlapping_the_study_period : not have at least one spell overlapping the study period
-* I_no_spell_longer_than_x_days_or_not_at_birth : not have at least one spell longer than 28 days or that does not start at birth
+* D_not_linked_to_D3_mother_child_ids: child is not present in the dataset D3_mother_child_ids (the dataset produced by the pregnancy algorithm, containing all children born from a pregnancy from the pregnancy algorithm)
+* E_child_in_multiple_pregnancies: to be listed as child born from more than one pregnancy 
+* F_child_not_LB: to be not live birth
+* G_less_than6months_atstudyend: exclude children aged less than 6 months at study end 
+* H_born_before_ _first_year_of_ND_data_available_ : since we want to follow a child from birth, we have to exclude children born before data on neurodevelopmental outcomes were available (the information was taken from Table 1 of the protocol (https://drive.google.com/drive/folders/1MbIMrmcwoHXu9a8gpXoklJhbULqB88Lf)
+* I_mother_notobservable_duringwholepregnancy: exclude a child if data on mother exposure 3 months before and during pregnancy are not available
+* L_no_spells : not have at least one observability period
+* M_all_spells_start_after_ending : not have at least one observability period in which the start is before the end
+* N_no_spell_overlapping_the_study_period : not have at least one spell overlapping the study period
+* O_no_spell_longer_than_x_days_or_not_at_birth : not have at least one spell longer than 28 days or that does not start at birth
 
+### Note: _first_year_of_ND_data_available_ is 1997 for Finland because we need data on mother drug exposure from 3 months before until end of pregnancy (in the propocol is stated that data on drug exposure are available from 1996)
 
 <br/>
 <br/>
