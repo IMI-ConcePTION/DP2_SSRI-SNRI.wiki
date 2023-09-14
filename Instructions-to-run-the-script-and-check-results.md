@@ -109,6 +109,7 @@ This 3 files contain the columns :
 * *   Mean_Time_btw_diagnosis_medication 
 * *   SD_Time_btw_diagnosis_medication 
 * *   N : count per strata
+* *  N_children_with_medication: number of children with medication
 * *  datasource:  name of the datasource as registered in the CDM_SOURCE
 
 
