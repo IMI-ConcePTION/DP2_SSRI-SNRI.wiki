@@ -14,8 +14,9 @@ If the script produces any error please contact Olga Paoletti by email or github
 <br/>
 
 ### Check the results produced
-If the script runs smoothly, you will find the results tables in the **g_export** folder and the same tables masked (with the lable "<5" masking small counts) in the **g_export_smallcountsremoved** folder. **You can decide which one upload on the DRE **
+If the script runs smoothly, you will find the results tables in the **g_export** folder and the same tables masked (with the lable "<5" masking small counts) in the **g_export_masked** folder. **You can decide which one upload on the DRE **
 <br/>
+If masking is not enough, in v3.0 of the script the Cube function was implemented and in the **g_export_to_check** folder you will find all the summary tables with information on which aggregation level contains small counts. This will help the DAP to decide the level of aggregation for each result table.
 <br/>
 <br/>
 The script will produce the following csv files :
@@ -27,15 +28,18 @@ It contains the number of excluded people per each of the exclusion criteria bel
 * A_sex_or_birth_date_is_not_defined : have no birth date and sex information 
 * B_birth_date_absurd : have no valid date of birth
 * C_not_children : to be aged 18 or over at the study start 
-* D_not_linked_to_person_relationship ; have no link with the mother id (in person_relationship istance table)
-* E_pregnancy_not_in_D3_cohort : to be born from a pregnancy not in the pregnancy algorithm output 
+* not_linked_to_D3_mother_child_ids: child is not present in the dataset D3_mother_child_ids (the dataset produced by the pregnancy algorithm, containing all children born from a pregnancy from the pregnancy algorithm)
+* child_in_multiple_pregnancies: to be born from a pregnancy not in the pregnancy algorithm output 
+* child_not_LB
+* less_than6months_atstudyend
+* criterium_name
+* mother_notobservable_duringwholepregnancy
 * F_no_spells : not have at least one observability period
 * G_all_spells_start_after_ending : not have at least one observability period in which the start is before the end
 * H_no_spell_overlapping_the_study_period : not have at least one spell overlapping the study period
 * I_no_spell_longer_than_x_days_or_not_at_birth : not have at least one spell longer than 28 days or that does not start at birth
 
 
-> The last row of the flowchart (N) contains the number of children included in the study population 
 <br/>
 <br/>
 
