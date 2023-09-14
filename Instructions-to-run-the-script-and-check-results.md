@@ -192,11 +192,11 @@ This 3 files contain the columns :
 
 This 3 files contain the columns :
 
-* *  algorithm : string specifying the algorithm 
-* *  numerator: Child years of follow-up per outcome matching algo 1,2,3 or 4 by ageband
-* *  denominator: Child years identified with the specific outcome by ageband
-* *  Ageband: "0-4", "0-6", "0-12", "0-17"
-* *  datasource:  name of the datasource as registered in the CDM_SOURCE
+* algorithm : string specifying the algorithm 
+* numerator: Child years of follow-up per outcome matching algo 1,2,3 or 4 by ageband
+* denominator: Child years identified with the specific outcome by ageband
+* Ageband: "0-4", "0-6", "0-12", "0-17"
+* datasource:  name of the datasource as registered in the CDM_SOURCE
 
 
 #### Dimensions for aggregation: Ageand
