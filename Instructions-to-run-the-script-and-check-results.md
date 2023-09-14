@@ -130,7 +130,7 @@ This 3 files contain the columns :
 * *   ALGO_2: 0 , 1
 * *   ALGO_4 : 0 , 1
 * *   Count : count per strata
-* *  datasource:  name of the datasource as registered in the CDM_SOURCE
+* *   datasource:  name of the datasource as registered in the CDM_SOURCE
 
 
 
