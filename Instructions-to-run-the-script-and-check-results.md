@@ -197,3 +197,12 @@ This 3 files contain the columns :
 * *  denominator: Child years identified with the specific outcome by ageband
 * *  Ageband: "0-4", "0-6", "0-12", "0-17"
 * *  datasource:  name of the datasource as registered in the CDM_SOURCE
+
+
+#### Dimensions for aggregation: Ageand
+
+-Maximum aggregation (99): “0-17”  
+-Aggregation level 1:  “0-4”  
+-Aggregation level 2:  “0-6”  
+-Aggregation level 3:  “0-12”  
+
