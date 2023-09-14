@@ -14,11 +14,16 @@ If the script produces any error please contact Olga Paoletti by email or github
 <br/>
 
 ### Check the results produced
-If the script runs smoothly, you will find the results tables in the **g_export** folder and the same tables masked (with the lable "<5" masking small counts) in the **g_export_masked** folder. **You can decide which one upload on the DRE **
+If the script runs smoothly, you will find the results tables in:
+- **g_export** folder
+- **g_export_masked** folder: same tables masked (with the lable "<5" masking small counts)
+
+
+If masking is not enough, in v3.0 of the script the Cube function was implemented and in the **g_export_to_check** folder you will find all the summary tables with information on which aggregation level contains small counts. This will help to decide the level of aggregation for each result table.
+
 <br/>
-If masking is not enough, in v3.0 of the script the Cube function was implemented and in the **g_export_to_check** folder you will find all the summary tables with information on which aggregation level contains small counts. This will help the DAP to decide the level of aggregation for each result table.
 <br/>
-<br/>
+
 The script will produce the following csv files :
 
 1.  _Flowchart_exclusion_criteria
@@ -51,12 +56,12 @@ It contains the number of excluded people per each of the exclusion criteria bel
 
 This 3 files contain the columns :
 
-* *  Number_diagnostic_codes_detected : "0", "1", "2", "3+"
-* *   sex_at_instance_creation : "M", "F", "Total"
-* *   Number_of_diagnosis : "First", "Second", "Third"
-* *   type_of_diagnostic_code : "specialist", "specialist"
-* *   N : count per strata
-* *  datasource:  name of the datasource as registered in the CDM_SOURCE
+* Number_diagnostic_codes_detected : "0", "1", "2", "3+"
+* sex_at_instance_creation : "M", "F", "Total"
+* Number_of_diagnosis : "First", "Second", "Third"
+* type_of_diagnostic_code : "specialist", "specialist"
+* N : count per strata
+* datasource:  name of the datasource as registered in the CDM_SOURCE
 
 
 <br/>
@@ -69,23 +74,22 @@ This 3 files contain the columns :
 
 This 3 files contain the columns :
 
-* *  Number_diagnostic_codes_detected : "0", "1", "2", "3+"
-* *   sex_at_instance_creation : "M", "F", "Total"
-* *   Median_Time_in_study 
-* *   IQR_Median_Time_in_study
-* *   Mean_Time_in_study 
-* *   SD_Mean_Time_in_study 
-* *   Median_age_at_first_diagnosis 
-* *   IQR_Median_age_at_first_diagnosis 
-* *   Mean_age_at_first_diagnosis 
-* *   SD_Mean_age_at_first_diagnosis 
-* *   Median_time_btw_codes 
-* *   IQR_time_btw_codes 
-* *   Mean_time_btw_codes 
-* *   SD_time_btw_codes 
-* *   N : count per strata
-* *  datasource:  name of the datasource as registered in the CDM_SOURCE
-
+* Number_diagnostic_codes_detected : "0", "1", "2", "3+"
+* sex_at_instance_creation : "M", "F", "Total"
+* Median_Time_in_study 
+* IQR_Median_Time_in_study
+* Mean_Time_in_study 
+* SD_Mean_Time_in_study 
+* Median_age_at_first_diagnosis 
+* IQR_Median_age_at_first_diagnosis 
+* Mean_age_at_first_diagnosis 
+* SD_Mean_age_at_first_diagnosis 
+* Median_time_btw_codes 
+* IQR_time_btw_codes 
+* Mean_time_btw_codes 
+* SD_time_btw_codes 
+* N : count per strata
+* datasource:  name of the datasource as registered in the CDM_SOURCE
 
 
 <br/>
@@ -102,15 +106,15 @@ This 3 files contain the columns :
 
 This 3 files contain the columns :
 
-* *  Number_diagnostic_codes_detected : "0", "1", "2", "3+"
-* *   sex_at_instance_creation : "M", "F", "Total"
-* *   Median_Time_btw_diagnosis_medication 
-* *   IQR_Time_btw_diagnosis_medication 
-* *   Mean_Time_btw_diagnosis_medication 
-* *   SD_Time_btw_diagnosis_medication 
-* *   N : count per strata
-* *  N_children_with_medication: number of children with medication
-* *  datasource:  name of the datasource as registered in the CDM_SOURCE
+* Number_diagnostic_codes_detected : "0", "1", "2", "3+"
+* sex_at_instance_creation : "M", "F", "Total"
+* Median_Time_btw_diagnosis_medication 
+* IQR_Time_btw_diagnosis_medication 
+* Mean_Time_btw_diagnosis_medication 
+* SD_Time_btw_diagnosis_medication 
+* N : count per strata
+* N_children_with_medication: number of children with medication
+* datasource:  name of the datasource as registered in the CDM_SOURCE
 
 
 
@@ -126,9 +130,9 @@ This 3 files contain the columns :
 
 This 3 files contain the columns :
 
-* *   ALGO_ _algorithm_number_: 0 , 1
-* *   Count : count per strata
-* *   datasource:  name of the datasource as registered in the CDM_SOURCE
+* ALGO_ _algorithm_number_: 0 , 1
+*  Count : count per strata
+*  datasource:  name of the datasource as registered in the CDM_SOURCE
 
 > with **algorithm_number** that takes values : 1,2 or 4 (the latter is applicable only for outcome ADHD)
 
@@ -161,13 +165,22 @@ UK: Wales | 4
 This 3 files contain the columns :
 
 * *  timeframe : period of time of the availability od data for the specific datasource (example "2003-01-01-2019-12-31")
-* *  prev_ _outcome__ _algorithm_number_ : string specifying the algorithm 
-* *  Birth_cohort : "1996-1999" (no DAP has data for 1995, so we will start with 1996), "2000-2004" , "2005-2009" , "2010-2014" , "2015-2019"
-* *  numerator : Number of children per outcome matching algo 1,2,3 or 4 
-* *  denominator : Children in Source Cohort by ageband
+* *  prev_ _outcome__ _algorithm_number_ :  Number of children per outcome matching algo 1,2 or 4 
+* *  Birth_cohort : year in which cihldren were born
+* *  in_population: Children in Source Cohort by ageband
 * *  datasource:  name of the datasource as registered in the CDM_SOURCE
 
 > with **algorithm_number** that takes values : 1,2 or 4 (the latter is applicable only for outcome ADHD)
+ 
+
+#### Dimensions for aggregation: Birth_cohort
+
+Maximum aggregation (99):  “1996-2004” “2005-2019/2020”  
+<br/>
+Aggregation level 1:  “1996-1999” “2000-2004” “2005-2009”  “2010-2014”  “2015-2019/2020”  
+<br/>
+Aggregation level 2:  “1996-2003” “2004-2011”  “2012-2019/2020” 
+
 
 <br/>
 <br/>
