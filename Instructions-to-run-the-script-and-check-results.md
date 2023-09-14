@@ -161,13 +161,13 @@ UK: Wales | 4
 This 3 files contain the columns :
 
 * *  timeframe : period of time of the availability od data for the specific datasource (example "2003-01-01-2019-12-31")
-* *  prev_outcome_ algo : string specifying the algorithm 
+* *  prev_ _outcome__ _algorithm_number_ : string specifying the algorithm 
 * *  Birth_cohort : "1996-1999" (no DAP has data for 1995, so we will start with 1996), "2000-2004" , "2005-2009" , "2010-2014" , "2015-2019"
 * *  numerator : Number of children per outcome matching algo 1,2,3 or 4 
 * *  denominator : Children in Source Cohort by ageband
 * *  datasource:  name of the datasource as registered in the CDM_SOURCE
 
- "prev_ADHD_1"   "prev_ADHD_4"  
+> with **algorithm_number** that takes values : 1,2 or 4 (the latter is applicable only for outcome ADHD)
 
 <br/>
 <br/>
