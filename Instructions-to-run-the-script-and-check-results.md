@@ -164,22 +164,21 @@ UK: Wales | 4
 
 This 3 files contain the columns :
 
-* *  timeframe : period of time of the availability od data for the specific datasource (example "2003-01-01-2019-12-31")
-* *  prev_ _outcome__ _algorithm_number_ :  Number of children per outcome matching algo 1,2 or 4 
-* *  Birth_cohort : year in which cihldren were born
-* *  in_population: Children in Source Cohort by ageband
-* *  datasource:  name of the datasource as registered in the CDM_SOURCE
+* timeframe : period of time of the availability od data for the specific datasource (example "2003-01-01-2019-12-31")
+* prev_ _outcome__ _algorithm_number_ :  Number of children per outcome matching algo 1,2 or 4 
+* Birth_cohort : year in which cihldren were born
+* in_population: Children in Source Cohort by ageband
+* datasource:  name of the datasource as registered in the CDM_SOURCE
 
 > with **algorithm_number** that takes values : 1,2 or 4 (the latter is applicable only for outcome ADHD)
  
 
+
 #### Dimensions for aggregation: Birth_cohort
 
-Maximum aggregation (99):  “1996-2004” “2005-2019/2020”  
-<br/>
-Aggregation level 1:  “1996-1999” “2000-2004” “2005-2009”  “2010-2014”  “2015-2019/2020”  
-<br/>
-Aggregation level 2:  “1996-2003” “2004-2011”  “2012-2019/2020” 
+-Maximum aggregation (99):  “1996-2004” “2005-2019/2020”  
+-Aggregation level 1:  “1996-1999” “2000-2004” “2005-2009”  “2010-2014”  “2015-2019/2020”  
+-Aggregation level 2:  “1996-2003” “2004-2011”  “2012-2019/2020” 
 
 
 <br/>
