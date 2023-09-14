@@ -120,38 +120,54 @@ This 3 files contain the columns :
 
 ***
 5. _D5_algorithms_combinations__**outcome**                      
- > with **outcome** that takeS values :"ADHD","ASD","ID"
+ > with **outcome** that takes values :"ADHD","ASD","ID"
 
 <br/>
 
 This 3 files contain the columns :
 
-* *   ALGO_1: 0 , 1
-* *   ALGO_2: 0 , 1
-* *   ALGO_4 : 0 , 1
+* *   ALGO_ _algorithm_number_: 0 , 1
 * *   Count : count per strata
 * *   datasource:  name of the datasource as registered in the CDM_SOURCE
 
+> with **algorithm_number** that takes values : 1,2 or 4 (the latter is applicable only for outcome ADHD)
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-78377654-7fff-5ef5-9a57-8b97316000b9"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+DAP | algorithm number
+-- | --
+Finland | 1 and 2
+France: EFEMERIS | None
+France: POMME | 4
+France: RHE 31 linked to EFEMERIS | 1
+Italy: Emilia Romagna | 1 and 4
+Norway | 1 and 4
+UK: Wales | 4
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 <br/>
 <br/>
 
 ***
 6. _D4_prevalence__**outcome**                      
- > with **outcome** that takeS values :"ADHD","ASD","ID"
+ > with **outcome** that takes values :"ADHD","ASD","ID"
 
 <br/>
 
 This 3 files contain the columns :
 
 * *  timeframe : period of time of the availability od data for the specific datasource (example "2003-01-01-2019-12-31")
-* *  algorithm : string specifying the algorithm 
+* *  prev_outcome_ algo : string specifying the algorithm 
 * *  Birth_cohort : "1996-1999" (no DAP has data for 1995, so we will start with 1996), "2000-2004" , "2005-2009" , "2010-2014" , "2015-2019"
 * *  numerator : Number of children per outcome matching algo 1,2,3 or 4 
 * *  denominator : Children in Source Cohort by ageband
 * *  datasource:  name of the datasource as registered in the CDM_SOURCE
 
+ "prev_ADHD_1"   "prev_ADHD_4"  
 
 <br/>
 <br/>
